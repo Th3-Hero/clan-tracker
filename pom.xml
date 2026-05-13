@@ -7,7 +7,7 @@
 	<parent>
 		<groupId>com.kseth</groupId>
 		<artifactId>development-starter-parent</artifactId>
-		<version>2.3.0</version>
+		<version>3.0.2</version>
 	</parent>
 
 	<groupId>com.th3hero</groupId>
@@ -18,7 +18,7 @@
 	<packaging>pom</packaging>
 
 	<properties>
-		<java.version>21</java.version>
+		<java.version>25</java.version>
 	</properties>
 
 	<modules>
