@@ -2,8 +2,7 @@ package com.th3hero.clantracker.app.wargaming.health;
 
 import com.th3hero.clantracker.app.wargaming.ClanSearch;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.boot.actuate.health.Health;
-import org.springframework.boot.actuate.health.HealthIndicator;
+import org.springframework.boot.health.contributor.Health;
 import org.springframework.http.MediaType;
 import org.springframework.web.client.ResourceAccessException;
 import org.springframework.web.client.RestClient;

@@ -27,6 +27,10 @@
 			<artifactId>development-starter-postgres</artifactId>
 			<scope>runtime</scope>
 		</dependency>
+		<dependency>
+			<groupId>com.kseth</groupId>
+			<artifactId>development-starter-jpa-test</artifactId>
+		</dependency>
 	</dependencies>
 
 </project>

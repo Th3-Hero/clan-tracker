@@ -1,6 +1,6 @@
 package com.th3hero.clantracker.app.controllers;
 
-import com.kseth.development.rest.error.ProblemDetailFactory;
+import com.kseth.development.rest.web.error.ProblemDetailFactory;
 import com.th3hero.clantracker.app.exceptions.ClanNotFoundException;
 import jakarta.persistence.EntityExistsException;
 import org.springframework.http.HttpStatus;
