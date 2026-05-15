@@ -32,6 +32,11 @@
 			<artifactId>development-starter-rest-webmvc</artifactId>
 		</dependency>
 		<dependency>
+			<groupId>com.kseth</groupId>
+			<artifactId>development-quartz</artifactId>
+		</dependency>
+
+		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-quartz</artifactId>
 		</dependency>
