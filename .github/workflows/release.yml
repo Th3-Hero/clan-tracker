@@ -11,7 +11,7 @@ jobs:
       java-version: '21'
       private-maven-proxy-repository: ${{ vars.PRIVATE_MAVEN_PROXY_REPOSITORY }}
       private-maven-user: ${{ vars.PRIVATE_MAVEN_USER }}
-      private-npm-registry: ${{ vars.PRIVATE_NPM_REGISTRY }}
+      private-npm-registry: ${{ vars.PRIVATE_SERVER_BASE }}/${{ vars.PRIVATE_NPM_REPOSITORY }}
       private-server-base: ${{ vars.PRIVATE_SERVER_BASE }}
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
